@@ -1,0 +1,2 @@
+[workspace]
+packages = ["ingestion", "rag", "webhook"]

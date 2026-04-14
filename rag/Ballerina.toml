@@ -1,0 +1,9 @@
+[package]
+org = "pree"
+name = "rag"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "rag"
+
+[build-options]
+sticky = true
